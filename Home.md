@@ -1,1 +1,5 @@
-Welcome to the goap wiki!
+Install
+
+Server
+
+Client
